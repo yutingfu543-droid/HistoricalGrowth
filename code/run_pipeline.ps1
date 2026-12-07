@@ -1,0 +1,12 @@
+$ErrorActionPreference = "Stop"
+$root = "D:\CodexData\Projects\HistoricalGrowth"
+$python = "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe"
+$env:PYTHONPATH = Join-Path $root ".deps"
+$env:TEMP = "D:\CodexData\Temp"
+$env:TMP = "D:\CodexData\Temp"
+Set-Location $root
+& $python "code\download_wdi.py"
+& $python "code\build_panel.py"
+& $python "code\make_docs.py"
+& $python "code\generate_checksums.py"
+Write-Host "Python pipeline completed. Run code/00_master.do in Stata for labels and checks."

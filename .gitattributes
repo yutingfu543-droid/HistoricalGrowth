@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.dta binary
+*.xls binary
+*.xlsx binary
+*.zip binary
+*.gz binary
+*.png binary
+*.jpg binary
+*.jpeg binary

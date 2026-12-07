@@ -1,0 +1,51 @@
+variable,label_cn,definition,unit,source,role,level
+iso3,国家代码,ISO 3166-1 alpha-3,,Crosswalk,标识变量,年度/五年
+country,国家名称,英文简称,,Crosswalk,标识变量,年度/五年
+year,年份,1950—2023,year,Crosswalk,标识变量,年度
+period5,五年区间,非重叠五年区间,,Constructed,标识变量,年度/五年
+gdp_pc_primary,人均GDP主序列,MPD 2011年国际元；2023年按WDI增长率链接,constant 2011 intl. $,MPD2023; WDI,主序列,年度/五年
+gdp_pc_growth,人均GDP增长率,100×Δln(实际人均GDP),annual %,Constructed,主要因变量,年度/五年
+gdp_pc_wdi,WDI人均GDP,2015年不变价美元,constant 2015 US$,WDI,稳健性序列,年度/五年
+gdp_wdi,WDI实际GDP,2015年不变价美元,constant 2015 US$,WDI,总量序列,年度/五年
+gdp_growth,实际GDP增长率,100×Δln(实际GDP),annual %,WDI,总量增长,年度/五年
+pop,总人口,年中人口,persons,WDI,规模变量,年度/五年
+pop_growth,人口增长率,WDI人口年增长率,annual %,WDI,人口增长,年度/五年
+gfcf_pct_gdp,资本形成率,固定资本形成总额占GDP比重,% GDP,WDI,投资,年度/五年
+gov_cons_pct_gdp,政府消费率,一般政府最终消费支出占GDP比重,% GDP,WDI,政府规模,年度/五年
+trade_pct_gdp,贸易开放度,进出口总额占GDP比重,% GDP,WDI,开放度,年度/五年
+fdi_pct_gdp,FDI流入,FDI净流入占GDP比重,% GDP,WDI,外部资本,年度/五年
+inflation_pct,通货膨胀率,消费者价格指数年增长率,annual %,WDI,宏观稳定,年度/五年
+resource_rents_pct_gdp,自然资源租金,自然资源租金占GDP比重,% GDP,WDI,资源依赖,年度/五年
+agri_pct_gdp,农业增加值占比,农业增加值占GDP比重,% GDP,WDI,结构转型,年度/五年
+industry_pct_gdp,工业增加值占比,工业增加值占GDP比重,% GDP,WDI,结构转型,年度/五年
+services_pct_gdp,服务业增加值占比,服务业增加值占GDP比重,% GDP,WDI,结构转型,年度/五年
+urban_pct,城市化率,城镇人口占总人口比重,%,WDI,结构转型,年度/五年
+credit_priv_pct_gdp,私人部门信贷,金融机构对私人部门国内信贷占GDP比重,% GDP,WDI,金融发展,年度/五年
+edu_exp_pct_gdp,教育支出,政府教育支出占GDP比重,% GDP,WDI,人力资本投入,年度/五年
+enroll_primary,小学毛入学率,小学毛入学率,%,WDI,教育流量,年度/五年
+enroll_secondary,中学毛入学率,中学毛入学率,%,WDI,教育流量,年度/五年
+enroll_tertiary,高等教育毛入学率,高等教育毛入学率,%,WDI,教育流量,年度/五年
+rd_exp_pct_gdp,研发支出,研发支出占GDP比重,% GDP,WDI,创新,年度/五年
+hc_pwt,PWT人力资本指数,基于教育年限和回报率的人力资本指数,index,PWT 10.01,主人力资本指标,年度/五年
+school_years,平均受教育年限,15岁以上人口平均受教育年限,years,Barro-Lee 2013,稳健性人力资本指标,年度/五年
+vdem_polyarchy,选举民主指数,V-Dem electoral democracy index,0—1,V-Dem v16,主制度指标,年度/五年
+vdem_libdem,自由民主指数,V-Dem liberal democracy index,0—1,V-Dem v16,制度稳健性,年度/五年
+vdem_rulelaw,法治指数,V-Dem rule of law index,0—1,V-Dem v16,制度质量,年度/五年
+vdem_corruption,腐败指数,V-Dem political corruption index,0—1,V-Dem v16,制度质量,年度/五年
+vdem_legcon,立法约束指数,V-Dem legislative constraints on the executive,0—1,V-Dem v16,行政约束,年度/五年
+polity2,Polity2,Polity5政体评分,-10—10,Polity5,制度稳健性,年度/五年
+conflict_incidence,武装冲突发生率,UCDP/PRIO ACD冲突是否发生,0/1,UCDP ACD 26.1,冲突暴露,年度/五年
+conflict_intensity,冲突强度,UCDP冲突强度等级,1/2,UCDP ACD 26.1,冲突强度,年度/五年
+battle_deaths,战斗死亡人数,UCDP battle-related deaths best estimate,persons,UCDP BRD 26.1,冲突代价,年度/五年
+battle_deaths_per_100k,每十万人战斗死亡,战斗死亡人数/人口×100000,per 100k,Constructed,标准化冲突代价,年度/五年
+abs_latitude,绝对纬度,首都纬度绝对值,degrees,CEPII GeoDist,地理,年度/五年
+landlocked,是否内陆国,CEPII landlocked,0/1,CEPII GeoDist,地理,年度/五年
+region_wb,世界银行地区,World Bank region,,World Bank,地区分类,年度/五年
+income_group_wb,收入组,World Bank income group,,World Bank,收入分类,年度/五年
+legal_origin,法律起源,La Porta et al. legal origin,,Manual crosswalk based on La Porta et al.,长期结构因素,年度/五年
+colonial_origin,殖民历史,殖民宗主国或独立前政治状态,,Manual crosswalk; CEPII/QoG cross-check,长期结构因素,年度/五年
+border_break,边界断点,统一/苏联解体等政治边界变化,0/1,Constructed,避免跨制度断裂解释,年度/五年
+gdp_source,GDP来源,该国家—年份GDP主序列来源,,Constructed,来源追踪,年度
+gdp_source_switch,GDP来源切换,相邻年份主序列来源是否切换,0/1,Constructed,避免来源切换造成增长伪影,年度
+coverage_gdp_pc,GDP覆盖率,五年区间内人均GDP非缺失比例,0—1,Constructed,数据质量,五年
+coverage_core,核心变量覆盖率,五年区间内核心变量平均非缺失比例,0—1,Constructed,数据质量,五年

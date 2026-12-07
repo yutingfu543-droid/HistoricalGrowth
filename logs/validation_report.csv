@@ -1,0 +1,11 @@
+check,passed,details
+annual_key_unique,True,iso3+year must be unique
+five_year_key_unique,True,iso3+period5 must be unique
+pilot_country_count,True,observed=15
+year_range_annual,True,observed=1950-2023
+crosswalk_complete,True,"region, income group, legal origin, colonial origin should be present"
+gdp_pc_coverage_1960_2022,True,coverage=1.000; required>=0.90
+core_coverage_1960_2019,True,coverage=0.936; required>=0.80
+conflict_coverage,True,coverage=0.954; required>=0.85
+gdp_source_traceable,True,all GDP observations should carry a source
+five_year_growth_reconstructable,True,at least some five-year growth rates should be calculated

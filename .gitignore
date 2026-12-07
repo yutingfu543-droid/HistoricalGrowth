@@ -1,0 +1,17 @@
+# Python / local dependency caches
+.deps/
+__pycache__/
+*.py[cod]
+
+# Rebuildable and transient files
+intermediate/
+outputs/
+
+# Raw source downloads are external inputs; verify with docs/source_checksums.csv
+raw/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

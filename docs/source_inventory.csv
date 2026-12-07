@@ -1,0 +1,11 @@
+source,provider,version,download_url,local_path,license_note,variables,retrieved_at_utc
+Maddison Project Database 2023,Groningen Growth and Development Centre,MPD2023,https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023,raw/maddison/mpd2023_web.xlsx,CC BY 4.0; cite MPD 2023,人均GDP长期序列,2026-12-07T09:54:36.280842+00:00
+Penn World Table 10.01,Groningen Growth and Development Centre,10.01,https://www.rug.nl/ggdc/productivity/pwt/pwt-releases/pwt1001,raw/pwt/pwt1001.xlsx,CC BY 4.0; cite Feenstra et al.,PWT人力资本指数,2026-12-07T09:54:36.280842+00:00
+World Development Indicators,World Bank,API snapshot 2026-12-07,https://api.worldbank.org/v2/,raw/wdi/,CC BY 4.0,宏观、人口、教育、结构变量,2026-12-07T09:54:36.280842+00:00
+V-Dem Country-Year Dataset,V-Dem Institute,v16,https://github.com/vdeminstitute/vdemdata,raw/vdem/vdemdata_16.0.tar.gz,CC BY-SA 4.0,制度变量,2026-12-07T09:54:36.280842+00:00
+Polity5,Center for Systemic Peace,p5v2018,https://www.systemicpeace.org/inscr/p5v2018.xls,raw/polity5/p5v2018.xls,Research use; cite Polity5,制度稳健性,2026-12-07T09:54:36.280842+00:00
+Barro-Lee Educational Attainment Dataset,Barro and Lee,2013 v2.2,https://barrolee.github.io/BarroLeeDataSet/Data.html,raw/barro_lee/BL2013_MF1599_v2.2.csv,Research use; cite Barro and Lee,平均受教育年限,2026-12-07T09:54:36.280842+00:00
+UCDP/PRIO Armed Conflict Dataset,Uppsala Conflict Data Program,26.1,https://ucdp.uu.se/downloads/,raw/ucdp/ucdp-prio-acd-261-csv.zip,CC BY 4.0; cite UCDP,冲突发生率与强度,2026-12-07T09:54:36.280842+00:00
+UCDP Battle-Related Deaths Dataset,Uppsala Conflict Data Program,26.1,https://ucdp.uu.se/downloads/,raw/ucdp/ucdp-brd-conf-261-csv.zip,CC BY 4.0; cite UCDP,战斗死亡人数,2026-12-07T09:54:36.280842+00:00
+CEPII GeoDist,CEPII,geo_cepii,https://www.cepii.fr/distance/geo_cepii.xls,raw/cepii/geo_cepii.xls,Open research use; cite CEPII,纬度、内陆国、地区,2026-12-07T09:54:36.280842+00:00
+Quality of Government Basic Dataset,University of Gothenburg,Jan 2024,https://www.qogdata.pol.gu.se/data/,raw/qog/qog_bas_ts_jan24.csv,CC BY 4.0; verify before redistribution,殖民历史交叉核对,2026-12-07T09:54:36.280842+00:00
